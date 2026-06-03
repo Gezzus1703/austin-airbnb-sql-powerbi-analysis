@@ -1,0 +1,16 @@
+# Local data files
+data/raw/
+data/raw/*.csv
+data/raw/*.gz
+data/raw/*.zip
+data/raw/*.xlsx
+
+# Power BI temporary files
+*.tmp
+
+# Keep screenshot folder structure
+!powerbi/screenshots/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
